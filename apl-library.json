@@ -1,20 +1,20 @@
 {
-  "name": "terminaltexteffects",
-  "package": "terminaltexteffects",
-  "version": "1.0.0",
-  "title": "مكتبة terminaltexteffects — مكتبة terminaltexteffects للغة APL للغة APL",
-  "description": "مكتبة terminaltexteffects للغة APL. كلمات عربية للغة APL تلف حزمة terminaltexteffects.",
-  "entry": "terminaltexteffects_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "terminaltexteffects"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "terminaltexteffects"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-terminaltexteffects"
+ "name": "terminaltexteffects",
+ "package": "terminaltexteffects",
+ "version": "1.0.0",
+ "title": "مكتبة terminaltexteffects للغة APL",
+ "description": "مكتبة terminaltexteffects للغة APL. كلمات عربية للغة APL تلف حزمة terminaltexteffects.",
+ "entry": "terminaltexteffects_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "terminaltexteffects"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "terminaltexteffects"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-terminaltexteffects"
 }
